@@ -2,7 +2,7 @@
 
 A recreation of the `std::jthread` concurrency tools for C++17. Includes the traditional stop_source and token, jthread itself, stop callbacks, and a condition variable. This repo requires the C++17 standard to compile. It will continue to function in later standards, but it is recommended to migrate to the standard tools should C++20 or higher become available for your project.
 
-The objects included in this repo are:
+The interface of the tools in this repo should match their standard counterparts exactly. However, for the sake of full documentation, a complete writeup of each tool can be found on this wiki. The tools included in this repo are:
 
 |                                                              |                                                                                                                                                                                                                                                                                                                                                                     |
 |--------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
